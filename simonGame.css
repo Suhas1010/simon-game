@@ -1,0 +1,48 @@
+*{
+    text-align: center;
+}
+
+button{
+    height: 200px;
+    width: 200px;
+    border-radius: 20%;
+    border: 5px solid black;
+    margin: 1rem;
+    transition: all 0.2s;
+}
+
+.red{
+    background-color: red;
+}
+
+.green{
+    background-color: green;
+}
+
+.orange{
+    background-color: orange;
+}
+
+.darkblue{
+    background-color: darkblue;
+}
+
+.btn-container{
+    display: flex;
+    justify-content: center;
+}
+
+.flash{
+    background-color: white;
+    opacity: 0.6;
+    transform: scale(1.1);
+}
+.userFlash{
+    background-color: pink;
+    opacity: 0.6;
+    transform: scale(1.1);
+}
+.end
+{
+    background-color: red;
+}
